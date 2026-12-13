@@ -144,6 +144,21 @@ function exibirResultados(resultados) {
             <a href="${concurso.gabarito}" target="_blank">
                 Baixar gabarito
             </a>
+                <div><br>
+        <h4>Assuntos da prova:</h4>
+        ${
+            concurso.assuntos?.disciplinas
+                ? Object.entries(concurso.assuntos.disciplinas).map(([disciplina, assuntos]) => `
+                    <div>
+                        <strong>${disciplina}</strong>
+                        <ul>
+                            ${assuntos.map(assunto => `<li>${assunto}</li>`).join("")}
+                        </ul>
+                    </div>
+                `).join("")
+                : "<p>Assuntos não cadastrados.</p>"
+        }
+    </div>
         `
 
         lista.appendChild(item)

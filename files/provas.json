@@ -1,5 +1,5 @@
 {
-  "total": 110,
+  "total": 151,
   "provas": [
     {
       "id": 1,
@@ -233,7 +233,53 @@
       "area": "segurança pública",
       "banca": "UPENET/IAUPE",
       "prova": "https://www.upenet.com.br/concluido/2018/18_pm/Provas_Gab/PROVA%20%20CADERNO%2001.pdf",
-      "gabarito": "https://www.upenet.com.br/concluido/2018/18_pm/Provas_Gab/110918_GABARITOS%20DEFINITIVOS.pdf"
+      "gabarito": "https://www.upenet.com.br/concluido/2018/18_pm/Provas_Gab/110918_GABARITOS%20DEFINITIVOS.pdf",
+      "assuntos": {
+        "disciplinas": {
+          "Língua Portuguesa": [
+            "Interpretação e compreensão de textos",
+            "Identificação de tema e ponto de vista",
+            "Relações de sentido: sinonímia, antonímia e equivalência",
+            "Coesão e mecanismos de retomada",
+            "Recursos expressivos e figuras de linguagem",
+            "Flexão verbal e emprego dos tempos e modos",
+            "Regência e formas de tratamento"
+          ],
+          "Matemática e Raciocínio Lógico": [
+            "Problemas com operações e sistemas simples",
+            "Análise combinatória",
+            "Progressão aritmética e progressão geométrica",
+            "Juros simples e compostos",
+            "Conjuntos e probabilidade"
+          ],
+          "Geografia de Pernambuco": [
+            "Território, localização e características físicas",
+            "Hidrografia e bacias hidrográficas",
+            "Clima, relevo e vegetação",
+            "População, urbanização e indicadores sociais",
+            "Economia, agricultura irrigada, indústria e turismo",
+            "Questões ambientais e desertificação"
+          ],
+          "História de Pernambuco": [
+            "Colonização e capitanias",
+            "Presença holandesa e governo de Maurício de Nassau",
+            "Economia açucareira",
+            "Guerra dos Mascates",
+            "Escravidão e história afro-pernambucana",
+            "Ditadura civil-militar e movimentos sociais"
+          ],
+          "Direito e Cidadania": [
+            "Direitos e deveres individuais e coletivos (Constituição Federal, art. 5º)",
+            "Princípio da igualdade",
+            "Inviolabilidade domiciliar",
+            "Desapropriação",
+            "Temas de ética e cidadania relacionados ao serviço público"
+          ]
+        },
+        "origem": "prova",
+        "status": "identificado_na_prova",
+        "observacao": "Assuntos identificados pela leitura do caderno de prova. Não representam a transcrição integral do edital."
+      }
     },
     {
       "id": 19,
@@ -246,7 +292,44 @@
       "area": "segurança pública",
       "banca": "IBFC",
       "prova": "https://fs.ibfc.org.br/arquivos/bc21cc76d79738d449e817d8a95ef926.pdf",
-      "gabarito": "https://fs.ibfc.org.br/arquivos/d550ccfa00e75d57f5faa5cd81991715.pdf"
+      "gabarito": "https://fs.ibfc.org.br/arquivos/d550ccfa00e75d57f5faa5cd81991715.pdf",
+      "assuntos": {
+        "disciplinas": {
+          "Língua Portuguesa": [
+            "Interpretação e compreensão textual",
+            "Gêneros e tipologia textual",
+            "Coesão e coerência",
+            "Sentido de palavras e expressões",
+            "Recursos linguísticos e efeitos de sentido"
+          ],
+          "Raciocínio Lógico": [
+            "Problemas de lógica e relações",
+            "Raciocínio dedutivo",
+            "Proposições e argumentos"
+          ],
+          "Noções Básicas de Informática": [
+            "Internet e intranet",
+            "Grupos de discussão e comunicação assíncrona"
+          ],
+          "Noções de Direito e Sociologia": [
+            "Abuso de autoridade",
+            "Crimes hediondos e equiparados",
+            "Crimes de tortura",
+            "Estatuto do Desarmamento",
+            "Estatuto da Criança e do Adolescente",
+            "Direitos e garantias fundamentais",
+            "Noções de Direito Penal e legislação especial",
+            "Temas de Sociologia presentes na prova"
+          ],
+          "Geografia e História da Paraíba": [
+            "Conteúdos de geografia do estado da Paraíba",
+            "Conteúdos de história da Paraíba"
+          ]
+        },
+        "origem": "prova",
+        "status": "identificado_na_prova",
+        "observacao": "As disciplinas e a distribuição de questões constam nas instruções do próprio caderno. Os tópicos detalhados foram identificados nas questões disponíveis; a prova agrupa Direito e Sociologia e também Geografia e História da Paraíba."
+      }
     },
     {
       "id": 20,
@@ -259,7 +342,69 @@
       "area": "segurança pública",
       "banca": "CESPE/CEBRASPE",
       "prova": "https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/provas-e-gabaritos-de-concursos-anteriores/agente-de-policia-federal-2014/Prova%20de%20APF.PDF/view",
-      "gabarito": "https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/provas-e-gabaritos-de-concursos-anteriores/agente-de-policia-federal-2014/Gabarito%20Definitivo.PDF/view"
+      "gabarito": "https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/provas-e-gabaritos-de-concursos-anteriores/agente-de-policia-federal-2014/Gabarito%20Definitivo.PDF/view",
+      "assuntos": {
+        "disciplinas": {
+          "Língua Portuguesa": [
+            "Compreensão e interpretação de textos",
+            "Tipologia textual e inferência",
+            "Coesão e referenciação",
+            "Semântica e vocabulário",
+            "Morfossintaxe, concordância e regência",
+            "Pontuação e crase",
+            "Redação oficial"
+          ],
+          "Informática": [
+            "Linux e Windows",
+            "Microsoft Word 2013",
+            "Redes de computadores e protocolos",
+            "Navegadores e correio eletrônico",
+            "Computação em nuvem",
+            "Organização e gerenciamento de arquivos",
+            "Segurança da informação: vírus, worms, hijackers, botnets e firewall"
+          ],
+          "Raciocínio Lógico": [
+            "Problemas de associação e ordenação",
+            "Argumentação lógica",
+            "Proposições e conectivos",
+            "Tabelas-verdade e tautologia",
+            "Conjuntos, probabilidade e análise combinatória"
+          ],
+          "Atualidades e conhecimentos gerais": [
+            "Tráfico de pessoas e trabalho escravo contemporâneo",
+            "Tráfico internacional de drogas e crime organizado",
+            "Crimes praticados pela internet",
+            "Organizações não governamentais e cidadania"
+          ],
+          "Noções de Administração Pública": [
+            "Abordagens clássica e sistêmica da administração",
+            "Evolução da administração pública brasileira",
+            "Reforma administrativa e profissionalização do serviço público",
+            "Cultura organizacional"
+          ],
+          "Administração Financeira e Orçamentária": [
+            "Princípios orçamentários",
+            "Receita pública: receitas correntes e de capital"
+          ],
+          "Ética no Serviço Público": [
+            "Ética e conduta do servidor público"
+          ],
+          "Contabilidade": [
+            "Patrimônio e controle patrimonial",
+            "Escrituração e fatos contábeis",
+            "Plano de contas",
+            "Demonstrações contábeis e balanço patrimonial",
+            "Balancete de verificação"
+          ],
+          "Economia": [
+            "Microeconomia",
+            "Oferta, demanda, preços e equilíbrio de mercado"
+          ]
+        },
+        "origem": "prova",
+        "status": "identificado_na_prova",
+        "observacao": "Conteúdos extraídos dos blocos e enunciados do caderno oficial da prova de Agente de Polícia Federal de 2014. A lista representa os assuntos identificáveis na prova, não a íntegra do edital."
+      }
     },
     {
       "id": 21,
@@ -1341,95 +1486,628 @@
       "id": 103
     },
     {
-    "id": 104,
-    "concurso": "Polícia Militar de Pernambuco (PMPE) 2024",
-    "cargo": "Soldado (Praça)",
-    "ano": 2024,
-    "esfera": "estadual",
-    "estado": "pe",
-    "regiao": "nordeste",
-    "area": "segurança pública",
-    "banca": "Instituto AOCP",
-    "prova": "https://link.institutoaocp.org.br/visualizar-prova-gabarito-definitivo-public/index.jsp",
-    "gabarito": "https://link.institutoaocp.org.br/visualizar-prova-gabarito-definitivo-public/index.jsp"
-  },
-  {
-    "id": 105,
-    "concurso": "Polícia Militar de Pernambuco (PMPE) 2024",
-    "cargo": "2º Tenente (Oficial QOPM)",
-    "ano": 2024,
-    "esfera": "estadual",
-    "estado": "pe",
-    "regiao": "nordeste",
-    "area": "segurança pública",
-    "banca": "Instituto AOCP",
-    "prova": "https://link.institutoaocp.org.br/visualizar-prova-gabarito-definitivo-public/index.jsp",
-    "gabarito": "https://link.institutoaocp.org.br/visualizar-prova-gabarito-definitivo-public/index.jsp"
-  },
-  {
-    "id": 106,
-    "concurso": "Prefeitura Municipal de Boa Vista - SMAG",
-    "cargo": "Assistente - Cuidador Escolar",
-    "ano": 2018,
-    "esfera": "municipal",
-    "estado": "rr",
-    "regiao": "Norte",
-    "area": "educação",
-    "banca": "FGV",
-    "prova": "https://netstorage.fgv.br/smag/PM_BOA_VISTA_Assistente_Cuidador_Escolar_%28ACE-3%29_Tipo_1.pdf",
-    "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/boavista2018_gabarito_definitivo.pdf"
-  },
-  {
-    "id": 107,
-    "concurso": "Prefeitura Municipal de Boa Vista - SMAG",
-    "cargo": "Professor Licenciado - Pedagogia",
-    "ano": 2018,
-    "esfera": "municipal",
-    "estado": "rr",
-    "regiao": "Norte",
-    "area": "educação",
-    "banca": "FGV",
-    "prova": "https://netstorage.fgv.br/smag/PM_BOA_VISTA_Professor_Licenciado_em_Pedagogia_%28PLP-1%29_Tipo_1.pdf",
-    "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/boavista2018_gabarito_definitivo.pdf"
-  },
-  {
-    "id": 108,
-    "concurso": "Prefeitura Municipal de Boa Vista - SMAG",
-    "cargo": "Professor Licenciado - Educação Física",
-    "ano": 2018,
-    "esfera": "municipal",
-    "estado": "rr",
-    "regiao": "Norte",
-    "area": "educação",
-    "banca": "FGV",
-    "prova": "https://netstorage.fgv.br/smag/PM_BOA_VISTA_Professor_Licenciado_em_Educacao_Fisica_%28PLEF-2%29_Tipo_1.pdf",
-    "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/boavista2018_gabarito_definitivo.pdf"
-  },
-  {
-    "id": 109,
-    "concurso": "Prefeitura Municipal de Boa Vista - Guarda Civil Municipal",
-    "cargo": "Guarda Municipal",
-    "ano": 2019,
-    "esfera": "municipal",
-    "estado": "rr",
-    "regiao": "Norte",
-    "area": "segurança pública",
-    "banca": "SELECON",
-    "prova": "https://eticaconcursos.com.br/provas/arquivos/prova/selecon-2020-prefeitura-de-boa-vista-rr-guarda-civil-municipal-prova.pdf",
-    "gabarito": "https://eticaconcursos.com.br/provas/arquivos/gabarito/selecon-2020-prefeitura-de-boa-vista-rr-guarda-civil-municipal-gabarito.pdf"
-  },
-  {
-    "id": 110,
-    "concurso": "Prefeitura Municipal de Boa Vista - Procuradoria",
-    "cargo": "Procurador Municipal",
-    "ano": 2019,
-    "esfera": "municipal",
-    "estado": "rr",
-    "regiao": "Norte",
-    "area": "administrativo",
-    "banca": "CEBRASPE",
-    "prova": "https://eticaconcursos.com.br/provas/arquivos/prova/cespe-2019-prefeitura-de-boa-vista-rr-procurador-municipal-prova.pdf",
-    "gabarito": "https://eticaconcursos.com.br/provas/arquivos/gabarito/cespe-2019-prefeitura-de-boa-vista-rr-procurador-municipal-gabarito.pdf"
-  }
+      "id": 104,
+      "concurso": "Polícia Militar de Pernambuco (PMPE) 2024",
+      "cargo": "Soldado (Praça)",
+      "ano": 2024,
+      "esfera": "estadual",
+      "estado": "pe",
+      "regiao": "nordeste",
+      "area": "segurança pública",
+      "banca": "Instituto AOCP",
+      "prova": "https://link.institutoaocp.org.br/visualizar-prova-gabarito-definitivo-public/index.jsp",
+      "gabarito": "https://link.institutoaocp.org.br/visualizar-prova-gabarito-definitivo-public/index.jsp"
+    },
+    {
+      "id": 105,
+      "concurso": "Polícia Militar de Pernambuco (PMPE) 2024",
+      "cargo": "2º Tenente (Oficial QOPM)",
+      "ano": 2024,
+      "esfera": "estadual",
+      "estado": "pe",
+      "regiao": "nordeste",
+      "area": "segurança pública",
+      "banca": "Instituto AOCP",
+      "prova": "https://link.institutoaocp.org.br/visualizar-prova-gabarito-definitivo-public/index.jsp",
+      "gabarito": "https://link.institutoaocp.org.br/visualizar-prova-gabarito-definitivo-public/index.jsp"
+    },
+    {
+      "id": 106,
+      "concurso": "Prefeitura Municipal de Boa Vista - SMAG",
+      "cargo": "Assistente - Cuidador Escolar",
+      "ano": 2018,
+      "esfera": "municipal",
+      "estado": "rr",
+      "regiao": "Norte",
+      "area": "educação",
+      "banca": "FGV",
+      "prova": "https://netstorage.fgv.br/smag/PM_BOA_VISTA_Assistente_Cuidador_Escolar_%28ACE-3%29_Tipo_1.pdf",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/boavista2018_gabarito_definitivo.pdf"
+    },
+    {
+      "id": 107,
+      "concurso": "Prefeitura Municipal de Boa Vista - SMAG",
+      "cargo": "Professor Licenciado - Pedagogia",
+      "ano": 2018,
+      "esfera": "municipal",
+      "estado": "rr",
+      "regiao": "Norte",
+      "area": "educação",
+      "banca": "FGV",
+      "prova": "https://netstorage.fgv.br/smag/PM_BOA_VISTA_Professor_Licenciado_em_Pedagogia_%28PLP-1%29_Tipo_1.pdf",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/boavista2018_gabarito_definitivo.pdf"
+    },
+    {
+      "id": 108,
+      "concurso": "Prefeitura Municipal de Boa Vista - SMAG",
+      "cargo": "Professor Licenciado - Educação Física",
+      "ano": 2018,
+      "esfera": "municipal",
+      "estado": "rr",
+      "regiao": "Norte",
+      "area": "educação",
+      "banca": "FGV",
+      "prova": "https://netstorage.fgv.br/smag/PM_BOA_VISTA_Professor_Licenciado_em_Educacao_Fisica_%28PLEF-2%29_Tipo_1.pdf",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/boavista2018_gabarito_definitivo.pdf"
+    },
+    {
+      "id": 109,
+      "concurso": "Prefeitura Municipal de Boa Vista - Guarda Civil Municipal",
+      "cargo": "Guarda Municipal",
+      "ano": 2019,
+      "esfera": "municipal",
+      "estado": "rr",
+      "regiao": "Norte",
+      "area": "segurança pública",
+      "banca": "SELECON",
+      "prova": "https://eticaconcursos.com.br/provas/arquivos/prova/selecon-2020-prefeitura-de-boa-vista-rr-guarda-civil-municipal-prova.pdf",
+      "gabarito": "https://eticaconcursos.com.br/provas/arquivos/gabarito/selecon-2020-prefeitura-de-boa-vista-rr-guarda-civil-municipal-gabarito.pdf"
+    },
+    {
+      "id": 110,
+      "concurso": "Prefeitura Municipal de Boa Vista - Procuradoria",
+      "cargo": "Procurador Municipal",
+      "ano": 2019,
+      "esfera": "municipal",
+      "estado": "rr",
+      "regiao": "Norte",
+      "area": "administrativo",
+      "banca": "CEBRASPE",
+      "prova": "https://eticaconcursos.com.br/provas/arquivos/prova/cespe-2019-prefeitura-de-boa-vista-rr-procurador-municipal-prova.pdf",
+      "gabarito": "https://eticaconcursos.com.br/provas/arquivos/gabarito/cespe-2019-prefeitura-de-boa-vista-rr-procurador-municipal-gabarito.pdf"
+    },
+    {
+      "concurso": "Secretaria de Estado da Saúde da Paraíba 2014",
+      "cargo": "Profissionais da área de saúde",
+      "ano": 2014,
+      "esfera": "estadual",
+      "estado": "pb",
+      "regiao": "nordeste",
+      "area": "saúde",
+      "banca": "IBFC",
+      "prova": "https://concursos.ibfc.org.br/informacoes/207/",
+      "gabarito": "https://concursos.ibfc.org.br/informacoes/207/",
+      "id": 111
+    },
+    {
+      "concurso": "Procuradoria Geral do Estado do Ceará 2024",
+      "cargo": "Técnico de Representação Judicial",
+      "ano": 2024,
+      "esfera": "estadual",
+      "estado": "ce",
+      "regiao": "nordeste",
+      "area": "jurídica",
+      "banca": "CEV/UECE",
+      "prova": "https://www.cev.uece.br/concurso-pge-2024/",
+      "gabarito": "https://www.cev.uece.br/2025/03/12/gabarito-oficial-definitivo-prova-objetiva-concurso-pge/",
+      "id": 112
+    },
+    {
+      "concurso": "SEAD-AP 2022",
+      "cargo": "Professor da Educação Básica e Profissional - Artes",
+      "ano": 2022,
+      "esfera": "estadual",
+      "estado": "ap",
+      "regiao": "norte",
+      "area": "educação",
+      "banca": "FGV",
+      "prova": "https://conhecimento.fgv.br/concursos/seadap22",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/seadap2022_gabarito_definitivo.pdf",
+      "id": 113
+    },
+    {
+      "concurso": "Tribunal de Justiça do Estado do Rio de Janeiro 2012",
+      "cargo": "Cargos dos XLII e XLIII Concursos Públicos",
+      "ano": 2012,
+      "esfera": "estadual",
+      "estado": "rj",
+      "regiao": "sudeste",
+      "area": "jurídica",
+      "banca": "FCC",
+      "prova": "https://www.tjrj.jus.br/documents/10136/1223281/aviso37-provas-gabaritos.pdf",
+      "gabarito": "https://www.tjrj.jus.br/documents/10136/1223281/aviso37-provas-gabaritos.pdf",
+      "id": 114
+    },
+    {
+      "concurso": "Curso de Formação de Sargentos do Corpo de Bombeiros Militar de Santa Catarina 2014",
+      "cargo": "Sargento do Corpo de Bombeiros Militar",
+      "ano": 2014,
+      "esfera": "estadual",
+      "estado": "sc",
+      "regiao": "sul",
+      "area": "segurança pública",
+      "banca": "CBMSC",
+      "prova": "https://www.cbm.sc.gov.br/processos-seletivos-internos/cfs-provas-e-gabaritos",
+      "gabarito": "https://www.cbm.sc.gov.br/processos-seletivos-internos/cfs-provas-e-gabaritos",
+      "id": 115
+    },
+    {
+      "concurso": "SEAD-AP 2018",
+      "cargo": "Analista Administrativo",
+      "ano": 2018,
+      "esfera": "estadual",
+      "estado": "ap",
+      "regiao": "norte",
+      "area": "administrativo",
+      "banca": "FCC",
+      "prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/59542/fcc-2018-sead-ap-analista-administrativo-prova.pdf",
+      "gabarito": "https://arquivos.qconcursos.com/prova/arquivo_prova/59542/fcc-2018-sead-ap-analista-administrativo-prova.pdf",
+      "id": 116
+    },
+    {
+      "concurso": "SEAD-AP 2018",
+      "cargo": "Assistente Administrativo",
+      "ano": 2018,
+      "esfera": "estadual",
+      "estado": "ap",
+      "regiao": "norte",
+      "area": "administrativo",
+      "banca": "FCC",
+      "prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/59544/fcc-2018-sead-ap-assistente-administrativo-prova.pdf",
+      "gabarito": "https://arquivos.qconcursos.com/prova/arquivo_prova/59544/fcc-2018-sead-ap-assistente-administrativo-prova.pdf",
+      "id": 117
+    },
+    {
+      "concurso": "Polícia Civil do Amapá 2010",
+      "cargo": "Delegado de Polícia",
+      "ano": 2010,
+      "esfera": "estadual",
+      "estado": "ap",
+      "regiao": "norte",
+      "area": "segurança pública",
+      "banca": "FCC",
+      "prova": "https://concursos-amapa.blogspot.com/search/label/CONCURSOS%202017",
+      "gabarito": "https://concursos-amapa.blogspot.com/search/label/CONCURSOS%202017",
+      "id": 118
+    },
+    {
+      "concurso": "Controladoria Geral do Município do Rio de Janeiro 2023",
+      "cargo": "Contador",
+      "ano": 2023,
+      "esfera": "municipal",
+      "estado": "rj",
+      "regiao": "sudeste",
+      "area": "administrativo",
+      "banca": "FGV",
+      "prova": "https://conhecimento.fgv.br/concursos/cgmrj23",
+      "gabarito": "https://conhecimento.fgv.br/concursos/cgmrj23",
+      "id": 119
+    },
+    {
+      "concurso": "Controladoria Geral do Município do Rio de Janeiro 2023",
+      "cargo": "Técnico de Controle Interno",
+      "ano": 2023,
+      "esfera": "municipal",
+      "estado": "rj",
+      "regiao": "sudeste",
+      "area": "administrativo",
+      "banca": "FGV",
+      "prova": "https://conhecimento.fgv.br/concursos/cgmrj23",
+      "gabarito": "https://conhecimento.fgv.br/concursos/cgmrj23",
+      "id": 120
+    },
+    {
+      "concurso": "Procuradoria Geral do Município do Rio de Janeiro 2025",
+      "cargo": "Procurador do Município",
+      "ano": 2025,
+      "esfera": "municipal",
+      "estado": "rj",
+      "regiao": "sudeste",
+      "area": "jurídica",
+      "banca": "FGV",
+      "prova": "https://conhecimento.fgv.br/concursos/concursopgmcmrioproc",
+      "gabarito": "https://conhecimento.fgv.br/concursos/concursopgmcmrioproc",
+      "id": 121
+    },
+    {
+      "concurso": "Polícia Militar de Santa Catarina 2023",
+      "cargo": "Oficial da Polícia Militar",
+      "ano": 2023,
+      "esfera": "estadual",
+      "estado": "sc",
+      "regiao": "sul",
+      "area": "segurança pública",
+      "banca": "Cebraspe",
+      "prova": "https://www.cebraspe.org.br/concursos/PM_SC_23_OFICIAL",
+      "gabarito": "https://www.cebraspe.org.br/concursos/PM_SC_23_OFICIAL",
+      "id": 122
+    },
+    {
+      "concurso": "Secretaria de Estado da Educação de Santa Catarina 2024 - Edital 1739",
+      "cargo": "Professor - Anos Iniciais do Ensino Fundamental",
+      "ano": 2024,
+      "esfera": "estadual",
+      "estado": "sc",
+      "regiao": "sul",
+      "area": "educação",
+      "banca": "FURB",
+      "prova": "https://concursos.furb.br/informacoes/360/",
+      "gabarito": "https://concursos.furb.br/informacoes/360/",
+      "id": 123
+    },
+    {
+      "concurso": "Secretaria de Estado da Educação de Santa Catarina 2024 - Edital 1740",
+      "cargo": "Professor - Anos Iniciais do Ensino Fundamental",
+      "ano": 2024,
+      "esfera": "estadual",
+      "estado": "sc",
+      "regiao": "sul",
+      "area": "educação",
+      "banca": "FURB",
+      "prova": "https://concursos.furb.br/informacoes/359/",
+      "gabarito": "https://concursos.furb.br/informacoes/359/",
+      "id": 124
+    },
+    {
+      "id": 125,
+      "concurso": "Prefeitura Municipal de Porto Acre - Edital 006/2024",
+      "cargo": "Técnico em Administração",
+      "ano": 2024,
+      "esfera": "municipal",
+      "estado": "ac",
+      "regiao": "norte",
+      "area": "administrativo",
+      "banca": "FUNDAPE",
+      "prova": "https://fundape.com.br/cursos_e_eventos/96",
+      "gabarito": "https://fundape.com.br/uploads/eventos_e_cursos/Gabarito%20Oficial-08-06-2024.pdf"
+    },
+    {
+      "id": 126,
+      "concurso": "Concurso Saeb 03/2022 - Secretaria da Educação da Bahia",
+      "cargo": "Coordenador Pedagógico",
+      "ano": 2022,
+      "esfera": "estadual",
+      "estado": "ba",
+      "regiao": "nordeste",
+      "area": "educação",
+      "banca": "Fundação Carlos Chagas (FCC)",
+      "prova": "https://www.ba.gov.br/administracao/noticia/2024-02/7561/governo-publica-resultado-final-do-concurso-para-educadores-neste-sabado-29",
+      "gabarito": "https://www.ba.gov.br/administracao/noticia/2024-02/7561/governo-publica-resultado-final-do-concurso-para-educadores-neste-sabado-29"
+    },
+    {
+      "id": 127,
+      "concurso": "SEEDF - Edital 31/2022",
+      "cargo": "Professor de Educação Básica",
+      "ano": 2022,
+      "esfera": "estadual",
+      "estado": "df",
+      "regiao": "centro-oeste",
+      "area": "educação",
+      "banca": "Quadrix",
+      "prova": "https://quadrix.org.br/informacoes/1180/",
+      "gabarito": "https://quadrix.org.br/informacoes/1180/"
+    },
+    {
+      "id": 128,
+      "concurso": "Secretaria de Estado da Educação de Goiás - Edital 007/2022",
+      "cargo": "Professor Nível III - Artes",
+      "ano": 2022,
+      "esfera": "estadual",
+      "estado": "go",
+      "regiao": "centro-oeste",
+      "area": "educação",
+      "banca": "Instituto Americano de Desenvolvimento (IADES)",
+      "prova": "https://goias.gov.br/administracao/edital-007-2022-concurso-publico-secretaria-de-estado-da-educacao/",
+      "gabarito": "https://goias.gov.br/administracao/edital-007-2022-concurso-publico-secretaria-de-estado-da-educacao/"
+    },
+    {
+      "id": 129,
+      "concurso": "Assembleia Legislativa do Maranhão 2023",
+      "cargo": "Técnico de Gestão Administrativa - Administrador de Recursos Humanos",
+      "ano": 2023,
+      "esfera": "estadual",
+      "estado": "ma",
+      "regiao": "nordeste",
+      "area": "administrativo",
+      "banca": "FGV",
+      "prova": "https://conhecimento.fgv.br/concursos/alema23",
+      "gabarito": "https://conhecimento.fgv.br/concursos/alema23"
+    },
+    {
+      "id": 130,
+      "concurso": "Conselho Regional de Administração de Mato Grosso do Sul - CRA-MS 2023",
+      "cargo": "Administrador",
+      "ano": 2023,
+      "esfera": "estadual",
+      "estado": "ms",
+      "regiao": "centro-oeste",
+      "area": "administrativo",
+      "banca": "Instituto Selecon",
+      "prova": "https://selecon.selecao.net.br/informacoes/28/",
+      "gabarito": "https://selecon.selecao.net.br/informacoes/28/"
+    },
+    {
+      "id": 131,
+      "concurso": "Secretaria de Estado de Saúde de Mato Grosso - SES-MT 2024",
+      "cargo": "Técnico em Farmácia",
+      "ano": 2024,
+      "esfera": "estadual",
+      "estado": "mt",
+      "regiao": "centro-oeste",
+      "area": "saúde",
+      "banca": "FGV",
+      "prova": "https://conhecimento.fgv.br/concursos/sesmt23",
+      "gabarito": "https://conhecimento.fgv.br/concursos/sesmt23"
+    },
+    {
+      "id": 132,
+      "concurso": "Prefeitura da Cidade do Recife - Concurso Público 01/2024",
+      "cargo": "Assistente Social - 20h",
+      "ano": 2024,
+      "esfera": "municipal",
+      "estado": "pe",
+      "regiao": "nordeste",
+      "area": "assistência social",
+      "banca": "IBADE",
+      "prova": "https://portal.ibade.selecao.site/edital/ver/69",
+      "gabarito": "https://s3.sa-east-1.amazonaws.com/cdn-ibade.selecao.site/edital/1/69/bcc9a4937e0a8795435bb67aee74fbd6.pdf"
+    },
+    {
+      "id": 133,
+      "concurso": "Assembleia Legislativa de Rondônia 2026",
+      "cargo": "Analista Legislativo (Área Administrativa)",
+      "ano": 2026,
+      "esfera": "estadual",
+      "estado": "ro",
+      "regiao": "norte",
+      "area": "administrativo",
+      "banca": "FGV",
+      "prova": "https://conhecimento.fgv.br/concursos/alero25",
+      "gabarito": "https://conhecimento.fgv.br/concursos/alero25"
+    },
+    {
+      "id": 134,
+      "concurso": "Tribunal de Justiça do Estado de Santa Catarina 2024",
+      "cargo": "Analista Jurídico",
+      "ano": 2024,
+      "esfera": "estadual",
+      "estado": "sc",
+      "regiao": "sul",
+      "area": "jurídica",
+      "banca": "FGV",
+      "prova": "https://conhecimento.fgv.br/concursos/tjscservidor24",
+      "gabarito": "https://conhecimento.fgv.br/concursos/tjscservidor24"
+    },
+    {
+      "id": 135,
+      "concurso": "Secretaria da Educação do Estado do Tocantins - Edital 01/2023",
+      "cargo": "Professor da Educação Básica - Coordenador Pedagógico",
+      "ano": 2023,
+      "esfera": "estadual",
+      "estado": "to",
+      "regiao": "norte",
+      "area": "educação",
+      "banca": "FGV",
+      "prova": "https://conhecimento.fgv.br/concursos/secad.to/01",
+      "gabarito": "https://conhecimento.fgv.br/concursos/secad.to/01"
+    },
+    {
+      "id": 136,
+      "concurso": "Secretaria de Estado da Fazenda do Amazonas - SEFAZ-AM 2022",
+      "cargo": "Analista de Tecnologia da Informação da Fazenda Estadual",
+      "ano": 2022,
+      "esfera": "estadual",
+      "estado": "am",
+      "regiao": "norte",
+      "area": "tecnologia",
+      "banca": "FGV",
+      "prova": "https://conhecimento.fgv.br/concursos/sefazam22",
+      "gabarito": "https://conhecimento.fgv.br/concursos/sefazam22"
+    },
+    {
+      "id": 137,
+      "concurso": "Procuradoria Geral do Estado do Ceará - Concurso PGE 2024",
+      "cargo": "Técnico de Representação Judicial - Área Direito",
+      "ano": 2024,
+      "esfera": "estadual",
+      "estado": "ce",
+      "regiao": "nordeste",
+      "area": "jurídica",
+      "banca": "CEV/UECE",
+      "prova": "https://www.cev.uece.br/concurso-pge-2024/",
+      "gabarito": "https://www.cev.uece.br/concurso-pge-2024/"
+    },
+    {
+      "id": 138,
+      "concurso": "SEGER-ES - Edital 35/2022",
+      "cargo": "Analista do Executivo - Administração",
+      "ano": 2022,
+      "esfera": "estadual",
+      "estado": "es",
+      "regiao": "sudeste",
+      "area": "administrativo",
+      "banca": "Instituto Consulplan",
+      "prova": "https://seger.es.gov.br/seger2022",
+      "gabarito": "https://seger.es.gov.br/seger2022"
+    },
+    {
+      "id": 139,
+      "concurso": "SESAPI - Processo Seletivo de Residência Médica 2026",
+      "cargo": "Médico - Acesso Direto",
+      "ano": 2026,
+      "esfera": "estadual",
+      "estado": "pi",
+      "regiao": "nordeste",
+      "area": "saúde",
+      "banca": "SESAPI/UESPI",
+      "prova": "https://app.sead.pi.gov.br/concursos",
+      "gabarito": "https://app.sead.pi.gov.br/concursos"
+    },
+    {
+      "id": 140,
+      "concurso": "Fundação de Atendimento Sócio-Educativo do Rio Grande do Sul - FASE/RS 2022",
+      "cargo": "Administrador",
+      "ano": 2022,
+      "esfera": "estadual",
+      "estado": "rs",
+      "regiao": "sul",
+      "area": "administrativo",
+      "banca": "Instituto Mais",
+      "prova": "https://fase.rs.gov.br/concurso-publico",
+      "gabarito": "https://www.institutomais.org.br/ckfinder/userfiles/files/FASE_GABARITOS%20FINAIS%20E%20DEFINITIVOS%20DAS%20PROVAS%20OBJETIVAS.pdf"
+    },
+    {
+      "id": 141,
+      "concurso": "Secretaria de Estado da Saúde de Sergipe - SES 2025",
+      "cargo": "Enfermeiro",
+      "ano": 2025,
+      "esfera": "estadual",
+      "estado": "se",
+      "regiao": "nordeste",
+      "area": "saúde",
+      "banca": "IBFC",
+      "prova": "https://ibfc.selecao.net.br/informacoes/475/",
+      "gabarito": "https://ibfc.selecao.net.br/informacoes/475/"
+    },
+    {
+      "id": 142,
+      "concurso": "Santos - CAPEP - Concurso Público 01/2022",
+      "cargo": "Agente Administrativo",
+      "ano": 2022,
+      "esfera": "municipal",
+      "estado": "sp",
+      "regiao": "sudeste",
+      "area": "administrativo",
+      "banca": "IBAM",
+      "prova": "https://antigo.ibamsp-concursos.org.br/site/concursos/documentos/667",
+      "gabarito": "https://antigo.ibamsp-concursos.org.br/site/concursos/documentos/667"
+    },
+    {
+      "id": 143,
+      "concurso": "Polícia Civil do Amapá - Concurso 2017",
+      "cargo": "Delegado de Polícia Civil",
+      "ano": 2017,
+      "esfera": "estadual",
+      "estado": "ap",
+      "regiao": "norte",
+      "area": "segurança pública",
+      "banca": "Fundação Carlos Chagas (FCC)",
+      "prova": "https://www.estudegratis.com.br/images/provas/42875-fcc-2017-pc-ap-delegado-de-policia-prova.pdf",
+      "gabarito": "https://www.estudegratis.com.br/images/provas/42875-fcc-2017-pc-ap-delegado-de-policia-gabarito.pdf"
+    },
+    {
+      "id": 144,
+      "concurso": "SEDUC-PA - Edital 01/2018 (C-173)",
+      "cargo": "Professor Classe I Nível A - Artes",
+      "ano": 2018,
+      "esfera": "estadual",
+      "estado": "pa",
+      "regiao": "norte",
+      "area": "educação",
+      "banca": "Consulplan",
+      "prova": "https://certou.com.br/wp-content/uploads/2026/11/prova-seduc-pa-2018-consulplan-professor-artes.pdf",
+      "gabarito": "https://certou.com.br/wp-content/uploads/2026/11/gabarito-seduc-pa-2018-consulplan-professor-artes.pdf"
+    },
+    {
+      "id": 145,
+      "concurso": "Prefeitura Municipal de Cascavel - Concurso Público 01/2022",
+      "cargo": "Agente Administrativo",
+      "ano": 2022,
+      "esfera": "municipal",
+      "estado": "pr",
+      "regiao": "sul",
+      "area": "administrativo",
+      "banca": "UNIOESTE",
+      "prova": "https://www.unioeste.br/portal/interno/concurso-externo-realizados-pela-unioeste/758-externos/58800-prefeitura-de-cascavel",
+      "gabarito": "https://www.unioeste.br/portal/files/1708/Concurso-Cascavel/2692/Edital-052-2022---Gabarito-definitivo"
+    },
+    {
+      "id": 146,
+      "concurso": "Assembleia Legislativa do Rio Grande do Norte - Edital 01/2022",
+      "cargo": "Técnico Legislativo - Apoio Administrativo",
+      "ano": 2022,
+      "esfera": "estadual",
+      "estado": "rn",
+      "regiao": "nordeste",
+      "area": "administrativo",
+      "banca": "Instituto AOCP",
+      "prova": "https://www.institutoaocp.org.br/concurso.jsp?id=421",
+      "gabarito": "https://www.institutoaocp.org.br/concurso.jsp?id=421"
+    },
+    {
+      "id": 147,
+      "concurso": "Prefeitura Municipal de Boa Vista - RR - Edital 002/2019",
+      "cargo": "Enfermeiro",
+      "ano": 2019,
+      "esfera": "municipal",
+      "estado": "rr",
+      "regiao": "norte",
+      "area": "saúde",
+      "banca": "Instituto Selecon",
+      "prova": "https://www.eticaconcursos.com.br/provas/arquivos/prova/selecon-2020-prefeitura-de-boa-vista-rr-enfermeiro-esf-prova.pdf",
+      "gabarito": "https://www.eticaconcursos.com.br/provas/arquivos/gabarito/selecon-2020-prefeitura-de-boa-vista-rr-enfermeiro-esf-gabarito.pdf"
+    },
+    {
+      "id": 148,
+      "concurso": "Empresa Brasileira de Serviços Hospitalares - EBSERH 2013",
+      "cargo": "Assistente Social",
+      "ano": 2013,
+      "esfera": "federal",
+      "estado": "nacional",
+      "regiao": "nacional",
+      "area": "assistência social",
+      "banca": "IBFC",
+      "prova": "https://jcconcursos.uol.com.br/media/uploads/provas/provas/2013/31490.pdf",
+      "gabarito": "https://jcconcursos.uol.com.br/media/uploads/provas/gabaritos/2013/31490.pdf"
+    },
+    {
+      "id": 149,
+      "concurso": "Empresa Brasileira de Serviços Hospitalares - EBSERH 2013",
+      "cargo": "Enfermeiro",
+      "ano": 2013,
+      "esfera": "federal",
+      "estado": "nacional",
+      "regiao": "nacional",
+      "area": "saúde",
+      "banca": "IBFC",
+      "prova": "https://jcconcursos.uol.com.br/media/uploads/provas/provas/2013/32246.pdf",
+      "gabarito": "https://jcconcursos.uol.com.br/media/uploads/provas/gabaritos/2013/32246.pdf"
+    },
+    {
+      "id": 150,
+      "concurso": "Prefeitura Municipal de Boa Vista - Concurso Público 2025",
+      "cargo": "Assistente - Especialidade: Assistente Administrativo",
+      "ano": 2025,
+      "esfera": "municipal",
+      "estado": "rr",
+      "regiao": "norte",
+      "area": "administrativo",
+      "banca": "CEBRASPE",
+      "prova": "https://www.cebraspe.org.br/concursos/pref_boa_vista_25_saude",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/pref_boa_vista_25_saude/arquivos/0AEF373BFE1730882D32009F8D4B2CC5581BACD5FC6608DDDAB8D027382D0E03.pdf"
+    },
+    {
+      "id": 151,
+      "concurso": "Polícia Civil do Estado de Roraima - Concurso 2022",
+      "cargo": "Agente de Polícia Civil",
+      "ano": 2022,
+      "esfera": "estadual",
+      "estado": "rr",
+      "regiao": "norte",
+      "area": "segurança pública",
+      "banca": "VUNESP",
+      "prova": "https://www.provasbrasil.com.br/provas-anteriores/agente-de-policia-civil-policia-civil-rr-vunesp-2022/",
+      "gabarito": "https://documento.vunesp.com.br/documento/stream/MzEwMzM0NA%3D%3D"
+    }
   ]
 }
