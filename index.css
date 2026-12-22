@@ -384,3 +384,94 @@ h1,h2,h3{
         font-size: 12px;
     }
 }
+
+#pix{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #6293dc;
+}
+
+/* RESPONSIVIDADE PARA CELULARES */
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 4%;
+        overflow-x: hidden;
+    }
+
+    /* Imagem */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Árvore ou conteúdo com largura fixa */
+    .treebox {
+        width: 100%;
+        max-width: 630px;
+    }
+
+    /* Título */
+    #titulo {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    /* Filtros */
+    .buttons {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .btn {
+        padding: 18px;
+    }
+
+    .btn label {
+        min-width: auto;
+        margin-right: 8px;
+        font-size: 12px;
+    }
+
+    /* Pesquisa */
+    .search > input {
+        padding: 14px;
+        font-size: 14px;
+    }
+
+    /* Resultados */
+    #resultList {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    #resultList li {
+        padding: 18px;
+    }
+
+    #resultList h3 {
+        font-size: 17px;
+    }
+
+    #resultList p {
+        font-size: 13px;
+    }
+
+    #resultList a {
+        padding: 9px 11px;
+        font-size: 12px;
+    }
+
+    /* Botão */
+    .button {
+        padding: 14px;
+        font-size: 15px;
+    }
+
+    /* Neve */
+    .snowball {
+        max-width: 12px;
+        max-height: 12px;
+    }
+}

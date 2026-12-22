@@ -233,7 +233,53 @@
       "area": "segurança pública",
       "banca": "UPENET/IAUPE",
       "prova": "https://www.upenet.com.br/concluido/2018/18_pm/Provas_Gab/PROVA%20%20CADERNO%2001.pdf",
-      "gabarito": "https://www.upenet.com.br/concluido/2018/18_pm/Provas_Gab/110918_GABARITOS%20DEFINITIVOS.pdf"
+      "gabarito": "https://www.upenet.com.br/concluido/2018/18_pm/Provas_Gab/110918_GABARITOS%20DEFINITIVOS.pdf",
+      "assuntos": {
+        "disciplinas": {
+          "Língua Portuguesa": [
+            "Interpretação e compreensão de textos",
+            "Identificação de tema e ponto de vista",
+            "Relações de sentido: sinonímia, antonímia e equivalência",
+            "Coesão e mecanismos de retomada",
+            "Recursos expressivos e figuras de linguagem",
+            "Flexão verbal e emprego dos tempos e modos",
+            "Regência e formas de tratamento"
+          ],
+          "Matemática e Raciocínio Lógico": [
+            "Problemas com operações e sistemas simples",
+            "Análise combinatória",
+            "Progressão aritmética e progressão geométrica",
+            "Juros simples e compostos",
+            "Conjuntos e probabilidade"
+          ],
+          "Geografia de Pernambuco": [
+            "Território, localização e características físicas",
+            "Hidrografia e bacias hidrográficas",
+            "Clima, relevo e vegetação",
+            "População, urbanização e indicadores sociais",
+            "Economia, agricultura irrigada, indústria e turismo",
+            "Questões ambientais e desertificação"
+          ],
+          "História de Pernambuco": [
+            "Colonização e capitanias",
+            "Presença holandesa e governo de Maurício de Nassau",
+            "Economia açucareira",
+            "Guerra dos Mascates",
+            "Escravidão e história afro-pernambucana",
+            "Ditadura civil-militar e movimentos sociais"
+          ],
+          "Direito e Cidadania": [
+            "Direitos e deveres individuais e coletivos (Constituição Federal, art. 5º)",
+            "Princípio da igualdade",
+            "Inviolabilidade domiciliar",
+            "Desapropriação",
+            "Temas de ética e cidadania relacionados ao serviço público"
+          ]
+        },
+        "origem": "prova",
+        "status": "identificado_na_prova",
+        "observacao": "Assuntos identificados pela leitura do caderno de prova. Não representam a transcrição integral do edital."
+      }
     },
     {
       "id": 19,
@@ -246,7 +292,44 @@
       "area": "segurança pública",
       "banca": "IBFC",
       "prova": "https://fs.ibfc.org.br/arquivos/bc21cc76d79738d449e817d8a95ef926.pdf",
-      "gabarito": "https://fs.ibfc.org.br/arquivos/d550ccfa00e75d57f5faa5cd81991715.pdf"
+      "gabarito": "https://fs.ibfc.org.br/arquivos/d550ccfa00e75d57f5faa5cd81991715.pdf",
+      "assuntos": {
+        "disciplinas": {
+          "Língua Portuguesa": [
+            "Interpretação e compreensão textual",
+            "Gêneros e tipologia textual",
+            "Coesão e coerência",
+            "Sentido de palavras e expressões",
+            "Recursos linguísticos e efeitos de sentido"
+          ],
+          "Raciocínio Lógico": [
+            "Problemas de lógica e relações",
+            "Raciocínio dedutivo",
+            "Proposições e argumentos"
+          ],
+          "Noções Básicas de Informática": [
+            "Internet e intranet",
+            "Grupos de discussão e comunicação assíncrona"
+          ],
+          "Noções de Direito e Sociologia": [
+            "Abuso de autoridade",
+            "Crimes hediondos e equiparados",
+            "Crimes de tortura",
+            "Estatuto do Desarmamento",
+            "Estatuto da Criança e do Adolescente",
+            "Direitos e garantias fundamentais",
+            "Noções de Direito Penal e legislação especial",
+            "Temas de Sociologia presentes na prova"
+          ],
+          "Geografia e História da Paraíba": [
+            "Conteúdos de geografia do estado da Paraíba",
+            "Conteúdos de história da Paraíba"
+          ]
+        },
+        "origem": "prova",
+        "status": "identificado_na_prova",
+        "observacao": "As disciplinas e a distribuição de questões constam nas instruções do próprio caderno. Os tópicos detalhados foram identificados nas questões disponíveis; a prova agrupa Direito e Sociologia e também Geografia e História da Paraíba."
+      }
     },
     {
       "id": 20,
@@ -259,7 +342,69 @@
       "area": "segurança pública",
       "banca": "CESPE/CEBRASPE",
       "prova": "https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/provas-e-gabaritos-de-concursos-anteriores/agente-de-policia-federal-2014/Prova%20de%20APF.PDF/view",
-      "gabarito": "https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/provas-e-gabaritos-de-concursos-anteriores/agente-de-policia-federal-2014/Gabarito%20Definitivo.PDF/view"
+      "gabarito": "https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/provas-e-gabaritos-de-concursos-anteriores/agente-de-policia-federal-2014/Gabarito%20Definitivo.PDF/view",
+      "assuntos": {
+        "disciplinas": {
+          "Língua Portuguesa": [
+            "Compreensão e interpretação de textos",
+            "Tipologia textual e inferência",
+            "Coesão e referenciação",
+            "Semântica e vocabulário",
+            "Morfossintaxe, concordância e regência",
+            "Pontuação e crase",
+            "Redação oficial"
+          ],
+          "Informática": [
+            "Linux e Windows",
+            "Microsoft Word 2013",
+            "Redes de computadores e protocolos",
+            "Navegadores e correio eletrônico",
+            "Computação em nuvem",
+            "Organização e gerenciamento de arquivos",
+            "Segurança da informação: vírus, worms, hijackers, botnets e firewall"
+          ],
+          "Raciocínio Lógico": [
+            "Problemas de associação e ordenação",
+            "Argumentação lógica",
+            "Proposições e conectivos",
+            "Tabelas-verdade e tautologia",
+            "Conjuntos, probabilidade e análise combinatória"
+          ],
+          "Atualidades e conhecimentos gerais": [
+            "Tráfico de pessoas e trabalho escravo contemporâneo",
+            "Tráfico internacional de drogas e crime organizado",
+            "Crimes praticados pela internet",
+            "Organizações não governamentais e cidadania"
+          ],
+          "Noções de Administração Pública": [
+            "Abordagens clássica e sistêmica da administração",
+            "Evolução da administração pública brasileira",
+            "Reforma administrativa e profissionalização do serviço público",
+            "Cultura organizacional"
+          ],
+          "Administração Financeira e Orçamentária": [
+            "Princípios orçamentários",
+            "Receita pública: receitas correntes e de capital"
+          ],
+          "Ética no Serviço Público": [
+            "Ética e conduta do servidor público"
+          ],
+          "Contabilidade": [
+            "Patrimônio e controle patrimonial",
+            "Escrituração e fatos contábeis",
+            "Plano de contas",
+            "Demonstrações contábeis e balanço patrimonial",
+            "Balancete de verificação"
+          ],
+          "Economia": [
+            "Microeconomia",
+            "Oferta, demanda, preços e equilíbrio de mercado"
+          ]
+        },
+        "origem": "prova",
+        "status": "identificado_na_prova",
+        "observacao": "Conteúdos extraídos dos blocos e enunciados do caderno oficial da prova de Agente de Polícia Federal de 2014. A lista representa os assuntos identificáveis na prova, não a íntegra do edital."
+      }
     },
     {
       "id": 21,
