@@ -145,7 +145,8 @@ function exibirResultados(resultados) {
                 Baixar gabarito
             </a>
                 <div><br>
-        <h4>Assuntos da prova:</h4>
+        <details class="assuntos">
+            <summary>Ver assuntos da prova</summary>
         ${
             concurso.assuntos?.disciplinas
                 ? Object.entries(concurso.assuntos.disciplinas).map(([disciplina, assuntos]) => `
@@ -158,6 +159,7 @@ function exibirResultados(resultados) {
                 `).join("")
                 : "<p>Assuntos não cadastrados.</p>"
         }
+    </details>
     </div>
         `
 

@@ -1,10 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap');
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+* { margin: 0; padding: 0; box-sizing: border-box; }
 
 :root {
     --background: #0b1120;
@@ -22,236 +19,101 @@ body {
     padding: 40px 7%;
     background: var(--background);
     color: var(--text);
-    font-family: 'Josefin Sans', sans-serif;
+    font-family: 'Source Sans 3', sans-serif;
 }
+h1, h2, h3, #titulo { font-family: 'Josefin Sans', sans-serif; }
+input, button { font-family: inherit; }
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 
-#picture{
+a { color: rgb(206, 228, 250); }
+h1, h2, h3, #titulo { color: var(--primary); }
+img { max-width: 100%; height: auto; filter: drop-shadow(0 0 10px #000); }
+
+#picture, #titulo, #pix {
     display: flex;
     justify-content: center;
     align-items: center;
 }
+#titulo { text-align: center; }
+#pix { color: #6293dc; }
 
-img {
-    filter: drop-shadow(0px 0px 10px rgb(0, 0, 0));
-}
+.treebox { position: relative; width: 100%; max-width: 630px; overflow: hidden; }
+.hide { display: none !important; }
 
-#titulo{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    color: #a0bae5;
-}
-
-.treebox{
-    position: relative;
-    width: 630px;
-    overflow: hidden;
-}
-
-a{
-    color: rgb(206, 228, 250);
-}
-
-h1,h2,h3{
-    color: #a0bae5;
-}
-
-
-
-/*snow*/
-.snowbox{
+/* NEVE */
+.snowbox { position: absolute; top: 0; left: 0; width: 100%; pointer-events: none; z-index: 9999; }
+.snowball {
     position: absolute;
-    top: 0;
+    top: -40px;
     left: 0;
-    width: 100%;
-    pointer-events: none;
-    z-index: 9999;
-}
-.snowball{
     width: 10px;
     background: whitesmoke;
     border-radius: 50%;
     animation: snowfalling 3s linear infinite;
-    position: absolute;
-    left: 0;
-    top: -40px;
 }
+@keyframes snowfalling { to { transform: translateY(100vh); } }
 
-@keyframes snowfalling{
-    0%{
-        transform: translateY(0);
-    }
-    100%{
-        transform: translateY(100vh);
-    }
-}
+.snowball:nth-child(1) { left: 80%; width: 20px; height: 20px; animation-delay: 2s;   animation-duration: 4s; }
+.snowball:nth-child(2) { left: 50%; width: 10px; height: 10px; animation-delay: 0s;   animation-duration: 6s; }
+.snowball:nth-child(3) { left: 35%; width: 15px; height: 15px; animation-delay: 0.5s; animation-duration: 6s; }
+.snowball:nth-child(4) { left: 20%; width: 7px;  height: 7px;  animation-delay: 2s;   animation-duration: 7s; }
+.snowball:nth-child(5) { left: 7%;  width: 20px; height: 20px; animation-delay: 1s;   animation-duration: 5s; }
+.snowball:nth-child(6) { left: 67%; width: 25px; height: 25px; animation-delay: 1s;   animation-duration: 4s; }
+.snowball:nth-child(7) { left: 80%; width: 6px;  height: 6px;  animation-delay: 2s;   animation-duration: 8s; }
+.snowball:nth-child(8) { left: 50%; width: 6px;  height: 6px;  animation-delay: 1s;   animation-duration: 9s; }
 
-.snowball:nth-child(1){
-    left: 80%;
-    width: 20px;
-    height: 20px;
-    animation-delay: 2s;
-    animation-duration: 4s;
-}
-
-.snowball:nth-child(2){
-    left: 50%;
-    width: 10px;
-    height: 10px;
-    animation-delay: 0s;
-    animation-duration: 6s;
-}
-
-.snowball:nth-child(3){
-    left: 35%;
-    width: 15px;
-    height: 15px;
-    animation-delay: 0.5s;
-    animation-duration: 6s;
-}
-
-.snowball:nth-child(4){
-    left: 20%;
-    width: 7px;
-    height: 7px;
-    animation-delay: 2s;
-    animation-duration: 7s;
-}
-
-.snowball:nth-child(5){
-    left: 7%;
-    width: 20px;
-    height: 20px;
-    animation-delay: 1s;
-    animation-duration: 5s;
-}
-
-.snowball:nth-child(6){
-    left: 67%;
-    width: 25px;
-    height: 25px;
-    animation-delay: 1s;
-    animation-duration: 4s;
-}
-
-.snowball:nth-child(7){
-    left: 80%;
-    width: 6px;
-    height: 6px;
-    animation-delay: 2s;
-    animation-duration: 8s;
-}
-
-.snowball:nth-child(8){
-    left: 50%;
-    width: 6px;
-    height: 6px;
-    animation-delay: 1s;
-    animation-duration: 9s;
-}
-
-/* =========================
-   PESQUISA
-========================= */
-
-.search {
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
+/* PESQUISA */
+.search { max-width: 1200px; margin: 0 auto; }
 .search > input {
     width: 100%;
-    padding: 17px 20px;
     margin-bottom: 25px;
+    padding: 17px 20px;
     background: var(--card);
     border: 1px solid var(--border);
-    border-radius: 12px;
+    border-radius: 4px;
     color: var(--text);
     font-size: 16px;
     outline: none;
     transition: 0.2s;
 }
+.search > input:focus { border-color: var(--primary); }
+.search > input::placeholder { color: var(--secondary); }
 
-.search > input:focus {
-    border-color: var(--primary);
-    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
-}
-
-.search > input::placeholder {
-    color: var(--secondary);
-}
-
-/* =========================
-   CONTAINER DOS FILTROS
-========================= */
-
+/* FILTROS: seções separadas por linha, como num caderno de prova */
 .buttons {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px;
+    gap: 24px 40px;
 }
-
-/* =========================
-   CARTÕES DOS FILTROS
-========================= */
-
-.btn {
-    display: block;
-    padding: 22px;
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    transition: 0.2s;
-}
-
-.btn:hover {
-    background: var(--card-hover);
-    border-color: var(--primary);
-}
-
-.btn p1 {
-    display: block;
-    margin-bottom: 18px;
-    color: var(--secondary);
-    font-size: 13px;
-    font-weight: bold;
-    letter-spacing: 1px;
-}
-
-/* =========================
-   OPÇÕES E CHECKBOXES
-========================= */
-
+.btn { min-width: 0; padding-top: 14px; border-top: 2px solid var(--border); }
+.btn p1 { display: block; margin-bottom: 14px; font-size: 16px; font-weight: 700; }
 .btn label {
     display: inline-flex;
     align-items: center;
-    justify-content: flex-start;
     gap: 8px;
-
     min-width: 85px;
-    margin: 0 12px 12px 0;
-
-    color: var(--text);
-    font-size: 13px;
-    cursor: pointer;
+    margin: 0 16px 12px 0;
+    font-size: 15px;
     white-space: nowrap;
-}
-
-.btn input[type="checkbox"] {
-    display: inline-block;
-    width: 16px;
-    height: 16px;
-    margin: 0;
-    flex-shrink: 0;
-    accent-color: var(--primary);
     cursor: pointer;
 }
+/* bolinha de gabarito */
+.btn input[type="checkbox"] {
+    appearance: none;
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    border: 2px solid var(--secondary);
+    border-radius: 50%;
+    cursor: pointer;
+}
+.btn input[type="checkbox"]:checked {
+    background: var(--primary);
+    border-color: var(--primary);
+    box-shadow: inset 0 0 0 3px var(--background);
+}
 
-/* =========================
-   BOTÃO PROCURAR
-========================= */
-
+/* BOTÃO PROCURAR */
 .button {
     display: block;
     width: 100%;
@@ -259,219 +121,60 @@ h1,h2,h3{
     padding: 16px;
     background: var(--primary);
     border: none;
-    border-radius: 12px;
-    color: white;
+    border-radius: 4px;
+    color: var(--background);
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
     transition: 0.2s;
 }
+.button:hover { background: var(--text); }
+.button:disabled { opacity: 0.5; cursor: not-allowed; }
 
-.button:hover {
-    background: var(--primary-hover);
-    transform: translateY(-2px);
-}
-
-.button:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-    transform: none;
-}
-
-/* =========================
-   RESULTADOS
-========================= */
-
-.result {
-    max-width: 1200px;
-    margin: 35px auto 0;
-}
-
-#resultList {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px;
-    list-style: none;
-}
-
-#resultList li {
-    padding: 24px;
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    transition: 0.2s;
-}
-
-#resultList li:hover {
-    transform: translateY(-3px);
-    border-color: var(--primary);
-}
-
-#resultList h3 {
-    margin-bottom: 18px;
-    color: white;
-    font-size: 19px;
-}
-
-#resultList p {
-    margin-bottom: 10px;
-    color: var(--secondary);
-    font-size: 14px;
-    line-height: 1.5;
-}
-
+/* RESULTADOS */
+.result { max-width: 1200px; margin: 35px auto 0; }
+#resultList { list-style: none; }
+#resultList > li { padding: 22px 0; border-bottom: 1px solid var(--border); }
+#resultList h3 { margin-bottom: 8px; color: var(--text); font-size: 20px; }
+#resultList p { margin-bottom: 4px; color: var(--secondary); font-size: 15px; line-height: 1.5; }
 #resultList a {
     display: inline-block;
-    margin: 12px 8px 0 0;
-    padding: 10px 14px;
-    background: rgba(59, 130, 246, 0.12);
-    border: 1px solid rgba(59, 130, 246, 0.3);
-    border-radius: 8px;
-    color: #60a5fa;
-    font-size: 13px;
-    font-weight: bold;
-    text-decoration: none;
-    transition: 0.2s;
+    margin: 10px 20px 0 0;
+    padding: 6px 0;
+    color: var(--primary);
+    font-weight: 700;
+    text-underline-offset: 4px;
 }
+#resultList a:hover { color: var(--text); }
 
-#resultList a:hover {
-    background: var(--primary);
-    color: white;
-}
+/* ASSUNTOS DA PROVA */
+.assuntos { margin-top: 12px; }
+.assuntos summary { color: var(--primary); font-weight: bold; cursor: pointer; }
+.assuntos summary:hover { color: var(--primary-hover); }
+.assuntos[open] summary { margin-bottom: 14px; }
+.disciplina { margin-bottom: 15px; }
+.disciplina strong { display: block; margin-bottom: 8px; }
+.disciplina ul { padding-left: 20px; }
+.disciplina li { margin-bottom: 6px; color: var(--secondary); font-size: 13px; line-height: 1.5; }
 
-/* =========================
-   ELEMENTOS OCULTOS
-========================= */
-
-.hide {
-    display: none !important;
-}
-
-/* =========================
-   RESPONSIVIDADE
-========================= */
-
+/* CELULAR */
 @media (max-width: 750px) {
-    body {
-        padding: 25px 5%;
-    }
+    body { padding: 20px 4%; overflow-x: hidden; }
+    #titulo { padding: 10px; font-size: 14px; }
+    .snowball { max-width: 12px; max-height: 12px; }
 
-    .buttons {
-        grid-template-columns: 1fr;
-    }
-
-    #resultList {
-        grid-template-columns: 1fr;
-    }
-
-    .btn {
-        padding: 18px;
-    }
-
-    #resultList li {
-        padding: 20px;
-    }
-}
-
-@media (max-width: 400px) {
-    body {
-        padding: 20px 4%;
-    }
-
-    #resultList a {
-        margin-right: 4px;
-        padding: 9px 10px;
-        font-size: 12px;
-    }
-}
-
-#pix{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #6293dc;
-}
-
-/* RESPONSIVIDADE PARA CELULARES */
-@media (max-width: 600px) {
-
-    body {
-        padding: 20px 4%;
-        overflow-x: hidden;
-    }
-
-    /* Imagem */
-    img {
-        max-width: 100%;
-        height: auto;
-    }
-
-    /* Árvore ou conteúdo com largura fixa */
-    .treebox {
-        width: 100%;
-        max-width: 630px;
-    }
-
-    /* Título */
-    #titulo {
-        padding: 10px;
-        font-size: 14px;
-    }
-
-    /* Filtros */
-    .buttons {
-        grid-template-columns: 1fr;
-        gap: 12px;
-    }
-
-    .btn {
-        padding: 18px;
-    }
-
+    .buttons { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .btn > div { flex-wrap: wrap; min-width: 0; max-width: 100%; }
+    .btn p1 { margin-bottom: 6px; }
     .btn label {
-        min-width: auto;
-        margin-right: 8px;
-        font-size: 12px;
+        min-width: 0;
+        max-width: 100%;
+        margin: 0 16px 0 0;
+        padding: 8px 0;
+        white-space: normal;
+        overflow-wrap: anywhere;
     }
 
-    /* Pesquisa */
-    .search > input {
-        padding: 14px;
-        font-size: 14px;
-    }
-
-    /* Resultados */
-    #resultList {
-        grid-template-columns: 1fr;
-        gap: 12px;
-    }
-
-    #resultList li {
-        padding: 18px;
-    }
-
-    #resultList h3 {
-        font-size: 17px;
-    }
-
-    #resultList p {
-        font-size: 13px;
-    }
-
-    #resultList a {
-        padding: 9px 11px;
-        font-size: 12px;
-    }
-
-    /* Botão */
-    .button {
-        padding: 14px;
-        font-size: 15px;
-    }
-
-    /* Neve */
-    .snowball {
-        max-width: 12px;
-        max-height: 12px;
-    }
+    .button { padding: 14px; }
+    #resultList h3 { font-size: 18px; }
 }

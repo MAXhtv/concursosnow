@@ -1,5 +1,5 @@
 {
-  "total": 167,
+  "total": 166,
   "provas": [
     {
       "id": 1,
@@ -1184,7 +1184,54 @@
       "area": "administrativo",
       "banca": "UPENET/IAUPE",
       "prova": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/260223_CADERNO%2034%20AGENTE%20ADMINITRATIVO%2026%2002%202023%20.pdf",
-      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf"
+      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf",
+      "assuntos": {
+        "disciplinas": {
+          "Língua Portuguesa": [
+            "Interpretação e compreensão de textos",
+            "Crase",
+            "Classes de palavras",
+            "Acentuação gráfica",
+            "Ortografia",
+            "Pontuação",
+            "Concordância nominal",
+            "Flexão e tempos verbais",
+            "Sintaxe: aposto e complementos",
+            "Período simples e composto"
+          ],
+          "Matemática e Raciocínio Lógico": [
+            "Princípio da casa dos pombos",
+            "Probabilidade",
+            "Conjuntos",
+            "Porcentagem",
+            "Operações e ordem de precedência",
+            "Proporcionalidade e divisão proporcional",
+            "Geometria: áreas"
+          ],
+          "Informática": [
+            "Correio eletrônico (Gmail)",
+            "Segurança contra ataques cibernéticos",
+            "Atalhos do Microsoft Word",
+            "Fórmulas do Microsoft Excel",
+            "Formatos de arquivo do PowerPoint"
+          ],
+          "Conhecimentos Específicos": [
+            "Princípios da Administração Pública (art. 37)",
+            "Conceitos de Administração",
+            "Níveis organizacionais: estratégico, tático e operacional",
+            "Visão estratégica e competências gerenciais",
+            "Processo administrativo",
+            "Gestão documental e arquivologia",
+            "Protocolo e tramitação de documentos",
+            "Atendimento ao público",
+            "Trabalho em equipe e organização no trabalho",
+            "Redação: ofício"
+          ]
+        },
+        "origem": "prova",
+        "status": "identificado_na_prova",
+        "observacao": "Assuntos identificados pela leitura do caderno de prova. Não representam a transcrição integral do edital."
+      }
     },
     {
       "id": 81,
@@ -1197,20 +1244,51 @@
       "area": "saúde",
       "banca": "UPENET/IAUPE",
       "prova": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/260223_CADERNO%2036%20%20AGENTE%20DE%20COMBATE%20A%20ENDEMIAS%20%20ACE%2026.02%20%20.pdf",
-      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf"
-    },
-    {
-      "id": 82,
-      "concurso": "Prefeitura de São José da Coroa Grande 2022",
-      "cargo": "Condutor de Ambulância",
-      "ano": 2022,
-      "esfera": "municipal",
-      "estado": "pe",
-      "regiao": "nordeste",
-      "area": "saúde",
-      "banca": "UPENET/IAUPE",
-      "prova": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/260223_CADERNO%2037%20%20%20CONDUTOR%20DE%20AMBULANCIA%2026.02%20%20.pdf",
-      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf"
+      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf",
+      "assuntos": {
+        "disciplinas": {
+          "Língua Portuguesa": [
+            "Interpretação e compreensão de textos",
+            "Crase",
+            "Classes de palavras",
+            "Acentuação gráfica",
+            "Ortografia",
+            "Pontuação",
+            "Concordância nominal",
+            "Flexão e tempos verbais",
+            "Sintaxe: aposto e complementos",
+            "Período simples e composto"
+          ],
+          "Matemática e Raciocínio Lógico": [
+            "Análise combinatória",
+            "Princípio da casa dos pombos",
+            "Probabilidade",
+            "Progressão aritmética",
+            "Porcentagem",
+            "Conjuntos",
+            "Operações básicas e frações",
+            "Mínimo múltiplo comum",
+            "Volume, densidade e áreas",
+            "Média aritmética",
+            "Proporcionalidade"
+          ],
+          "Conhecimentos Específicos": [
+            "Infecções sexualmente transmissíveis (sífilis)",
+            "Colesterol e risco cardiovascular",
+            "Expectativa de vida",
+            "Dengue e leptospirose",
+            "Doenças negligenciadas",
+            "Epidemiologia e controle de patógenos",
+            "Sistema de Informação em Saúde",
+            "Doenças diarreicas agudas",
+            "Vigilância em saúde e ANVISA",
+            "Doenças transmissíveis e não transmissíveis"
+          ]
+        },
+        "origem": "prova",
+        "status": "identificado_na_prova",
+        "observacao": "Assuntos identificados pela leitura do caderno de prova. Não representam a transcrição integral do edital."
+      }
     },
     {
       "id": 83,
@@ -1223,7 +1301,53 @@
       "area": "assistência social",
       "banca": "UPENET/IAUPE",
       "prova": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/260223_CADERNO%2039%20CUIDADOR%20.pdf",
-      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf"
+      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf",
+      "assuntos": {
+        "disciplinas": {
+          "Língua Portuguesa": [
+            "Interpretação e compreensão de textos",
+            "Crase",
+            "Classes de palavras",
+            "Acentuação gráfica",
+            "Ortografia",
+            "Pontuação",
+            "Concordância nominal",
+            "Flexão e tempos verbais",
+            "Sintaxe: aposto e complementos",
+            "Período simples e composto"
+          ],
+          "Matemática e Raciocínio Lógico": [
+            "Princípio da casa dos pombos",
+            "Probabilidade",
+            "Conjuntos",
+            "Porcentagem",
+            "Operações e ordem de precedência",
+            "Proporcionalidade e divisão proporcional",
+            "Geometria: áreas"
+          ],
+          "Informática": [
+            "Correio eletrônico (Gmail)",
+            "Segurança contra ataques cibernéticos",
+            "Atalhos do Microsoft Word",
+            "Fórmulas do Microsoft Excel",
+            "Formatos de arquivo do PowerPoint"
+          ],
+          "Conhecimentos Específicos": [
+            "Atribuições do cuidador",
+            "Cuidado com o idoso e rotina diária",
+            "Comportamento e ética no trabalho",
+            "Alimentação e nutrição",
+            "Higiene corporal e oral",
+            "Prevenção de lesões de pele",
+            "Prevenção de acidentes domésticos",
+            "Constipação intestinal e mobilidade",
+            "Organização de medicamentos"
+          ]
+        },
+        "origem": "prova",
+        "status": "identificado_na_prova",
+        "observacao": "Assuntos identificados pela leitura do caderno de prova. Não representam a transcrição integral do edital."
+      }
     },
     {
       "id": 84,
@@ -1236,7 +1360,52 @@
       "area": "administrativo",
       "banca": "UPENET/IAUPE",
       "prova": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/260223_CADERNO%2042%20FISCAL%20DE%20MEIO%20AMBIENTE%2026%2002%202023.pdf",
-      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf"
+      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf",
+      "assuntos": {
+        "disciplinas": {
+          "Língua Portuguesa": [
+            "Interpretação e compreensão de textos",
+            "Crase",
+            "Classes de palavras",
+            "Acentuação gráfica",
+            "Ortografia",
+            "Pontuação",
+            "Concordância nominal",
+            "Flexão e tempos verbais",
+            "Sintaxe: aposto e complementos",
+            "Período simples e composto"
+          ],
+          "Matemática e Raciocínio Lógico": [
+            "Princípio da casa dos pombos",
+            "Probabilidade",
+            "Conjuntos",
+            "Porcentagem",
+            "Operações e ordem de precedência",
+            "Proporcionalidade e divisão proporcional",
+            "Geometria: áreas"
+          ],
+          "Informática": [
+            "Correio eletrônico (Gmail)",
+            "Segurança contra ataques cibernéticos",
+            "Atalhos do Microsoft Word",
+            "Fórmulas do Microsoft Excel",
+            "Formatos de arquivo do PowerPoint"
+          ],
+          "Conhecimentos Específicos": [
+            "Competências para fiscalização ambiental",
+            "Meio ambiente ecologicamente equilibrado",
+            "Lei nº 9.605/1998 (crimes ambientais)",
+            "Decreto nº 6.514/2008 (infrações administrativas)",
+            "Lei nº 5.197/1967 (proteção à fauna)",
+            "Decreto-Lei nº 221/1967 (pesca)",
+            "COSEMA/PE e câmaras técnicas",
+            "Licenciamento ambiental"
+          ]
+        },
+        "origem": "prova",
+        "status": "identificado_na_prova",
+        "observacao": "Assuntos identificados pela leitura do caderno de prova. Não representam a transcrição integral do edital."
+      }
     },
     {
       "id": 85,
@@ -1249,7 +1418,52 @@
       "area": "administrativo",
       "banca": "UPENET/IAUPE",
       "prova": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/260223_CADERNO%2043%20FISCAL%20DE%20OBRAS%2026%2002%202023.pdf",
-      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf"
+      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf",
+      "assuntos": {
+        "disciplinas": {
+          "Língua Portuguesa": [
+            "Interpretação e compreensão de textos",
+            "Crase",
+            "Classes de palavras",
+            "Acentuação gráfica",
+            "Ortografia",
+            "Pontuação",
+            "Concordância nominal",
+            "Flexão e tempos verbais",
+            "Sintaxe: aposto e complementos",
+            "Período simples e composto"
+          ],
+          "Matemática e Raciocínio Lógico": [
+            "Princípio da casa dos pombos",
+            "Probabilidade",
+            "Conjuntos",
+            "Porcentagem",
+            "Operações e ordem de precedência",
+            "Proporcionalidade e divisão proporcional",
+            "Geometria: áreas"
+          ],
+          "Informática": [
+            "Correio eletrônico (Gmail)",
+            "Segurança contra ataques cibernéticos",
+            "Atalhos do Microsoft Word",
+            "Fórmulas do Microsoft Excel",
+            "Formatos de arquivo do PowerPoint"
+          ],
+          "Conhecimentos Específicos": [
+            "Redação oficial: edital, memorando e relatório",
+            "Atribuições e postura do fiscal de obras",
+            "Notificação",
+            "Acessibilidade",
+            "Parcelamento do solo: remembramento",
+            "Lei Orgânica de São José da Coroa Grande",
+            "Materiais e técnicas de construção",
+            "Segurança do trabalho: NR-18 e NR-35"
+          ]
+        },
+        "origem": "prova",
+        "status": "identificado_na_prova",
+        "observacao": "Assuntos identificados pela leitura do caderno de prova. Não representam a transcrição integral do edital."
+      }
     },
     {
       "id": 86,
@@ -1262,7 +1476,51 @@
       "area": "administrativo",
       "banca": "UPENET/IAUPE",
       "prova": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/260223_CADERNO%2044%20%20FISCAL%20DE%20TRIBUTOS%2026%2002%202023%20.pdf",
-      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf"
+      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf",
+      "assuntos": {
+        "disciplinas": {
+          "Língua Portuguesa": [
+            "Interpretação e compreensão de textos",
+            "Crase",
+            "Classes de palavras",
+            "Acentuação gráfica",
+            "Ortografia",
+            "Pontuação",
+            "Concordância nominal",
+            "Flexão e tempos verbais",
+            "Sintaxe: aposto e complementos",
+            "Período simples e composto"
+          ],
+          "Matemática e Raciocínio Lógico": [
+            "Princípio da casa dos pombos",
+            "Probabilidade",
+            "Conjuntos",
+            "Porcentagem",
+            "Operações e ordem de precedência",
+            "Proporcionalidade e divisão proporcional",
+            "Geometria: áreas"
+          ],
+          "Informática": [
+            "Correio eletrônico (Gmail)",
+            "Segurança contra ataques cibernéticos",
+            "Atalhos do Microsoft Word",
+            "Fórmulas do Microsoft Excel",
+            "Formatos de arquivo do PowerPoint"
+          ],
+          "Conhecimentos Específicos": [
+            "Imposto sobre Serviços (ISS): incidência, fato gerador, sujeito ativo, local de recolhimento e cálculo",
+            "Código Tributário de São José da Coroa Grande",
+            "Impostos municipais",
+            "ITBI",
+            "IPTU",
+            "Taxa de Limpeza Pública",
+            "Contribuição de Melhoria"
+          ]
+        },
+        "origem": "prova",
+        "status": "identificado_na_prova",
+        "observacao": "Assuntos identificados pela leitura do caderno de prova. Não representam a transcrição integral do edital."
+      }
     },
     {
       "id": 87,
@@ -1275,7 +1533,59 @@
       "area": "saúde",
       "banca": "UPENET/IAUPE",
       "prova": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/260223_CADERNO%2047%20TECNICO%20DE%20ENFERMAGEM%20%2026%2002%202023.pdf",
-      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf"
+      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf",
+      "assuntos": {
+        "disciplinas": {
+          "Língua Portuguesa": [
+            "Interpretação e compreensão de textos",
+            "Crase",
+            "Classes de palavras",
+            "Acentuação gráfica",
+            "Ortografia",
+            "Pontuação",
+            "Concordância nominal",
+            "Flexão e tempos verbais",
+            "Sintaxe: aposto e complementos",
+            "Período simples e composto"
+          ],
+          "Matemática e Raciocínio Lógico": [
+            "Princípio da casa dos pombos",
+            "Probabilidade",
+            "Conjuntos",
+            "Porcentagem",
+            "Operações e ordem de precedência",
+            "Proporcionalidade e divisão proporcional",
+            "Geometria: áreas"
+          ],
+          "Informática": [
+            "Correio eletrônico (Gmail)",
+            "Segurança contra ataques cibernéticos",
+            "Atalhos do Microsoft Word",
+            "Fórmulas do Microsoft Excel",
+            "Formatos de arquivo do PowerPoint"
+          ],
+          "Conhecimentos Específicos": [
+            "Posições para exames e tratamentos",
+            "Transporte inter-hospitalar",
+            "Cálculo de medicação",
+            "Sinais vitais",
+            "Controle de hemorragia",
+            "Oxigenoterapia",
+            "Lesão por pressão",
+            "Nutrição enteral",
+            "Feridas e curativos",
+            "Aspiração orofaríngea",
+            "Assistência ao recém-nascido",
+            "Diabetes gestacional",
+            "Assistência ao parto normal",
+            "Cateteres periféricos",
+            "Infecção relacionada à assistência à saúde"
+          ]
+        },
+        "origem": "prova",
+        "status": "identificado_na_prova",
+        "observacao": "Assuntos identificados pela leitura do caderno de prova. Não representam a transcrição integral do edital."
+      }
     },
     {
       "id": 88,
@@ -1288,7 +1598,59 @@
       "area": "saúde",
       "banca": "UPENET/IAUPE",
       "prova": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/260223_CADERNO%2048%20TECNICO%20DE%20ENFERMAGEM%20-%20PSF%2026%2002%202023%20.pdf",
-      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf"
+      "gabarito": "https://www.upenet.com.br/concursos/22_SJCG/Prova_Gab/230317_GAB_DEF_.pdf",
+      "assuntos": {
+        "disciplinas": {
+          "Língua Portuguesa": [
+            "Interpretação e compreensão de textos",
+            "Crase",
+            "Classes de palavras",
+            "Acentuação gráfica",
+            "Ortografia",
+            "Pontuação",
+            "Concordância nominal",
+            "Flexão e tempos verbais",
+            "Sintaxe: aposto e complementos",
+            "Período simples e composto"
+          ],
+          "Matemática e Raciocínio Lógico": [
+            "Princípio da casa dos pombos",
+            "Probabilidade",
+            "Conjuntos",
+            "Porcentagem",
+            "Operações e ordem de precedência",
+            "Proporcionalidade e divisão proporcional",
+            "Geometria: áreas"
+          ],
+          "Informática": [
+            "Correio eletrônico (Gmail)",
+            "Segurança contra ataques cibernéticos",
+            "Atalhos do Microsoft Word",
+            "Fórmulas do Microsoft Excel",
+            "Formatos de arquivo do PowerPoint"
+          ],
+          "Conhecimentos Específicos": [
+            "Anotações de enfermagem",
+            "Higiene do paciente",
+            "Enema",
+            "Diabetes mellitus",
+            "Hepatite B",
+            "Territorialização",
+            "Cálculo de medicação",
+            "Calendário vacinal",
+            "Sinais vitais",
+            "Hanseníase",
+            "Saúde da criança e suplementação",
+            "Sífilis na gestação",
+            "Pré-natal",
+            "Curativos",
+            "Prevenção de lesão por pressão"
+          ]
+        },
+        "origem": "prova",
+        "status": "identificado_na_prova",
+        "observacao": "Assuntos identificados pela leitura do caderno de prova. Não representam a transcrição integral do edital."
+      }
     },
     {
       "id": 89,
@@ -1314,7 +1676,86 @@
       "area": "administrativo",
       "banca": "UPENET/IAUPE",
       "prova": "https://www.upenet.com.br/concursos/22_Sefaz/Provas_Gab/ANALISTA%20DE%20APOIO%20ADMINISTRATIVO%20CADERNO%2001.pdf",
-      "gabarito": "https://www.upenet.com.br/concursos/22_Sefaz/Provas_Gab/220629_ANALISTA%20DE%20APOIO%20ADMINISTRATIVO%20DEFINITIVO%20%282%29.pdf"
+      "gabarito": "https://www.upenet.com.br/concursos/22_Sefaz/Provas_Gab/220629_ANALISTA%20DE%20APOIO%20ADMINISTRATIVO%20DEFINITIVO%20%282%29.pdf",
+      "assuntos": {
+        "disciplinas": {
+          "Língua Portuguesa": [
+            "Interpretação de textos e gênero textual",
+            "Intertextualidade",
+            "Coesão e referenciação",
+            "Semântica",
+            "Tipologia textual",
+            "Relações entre orações e conectivos",
+            "Conjugação verbal",
+            "Concordância e regência",
+            "Acentuação, ortografia, pontuação e crase",
+            "Linguagem verbal e não verbal"
+          ],
+          "Raciocínio Lógico Matemático": [
+            "Princípio da casa dos pombos",
+            "Sequência de Fibonacci",
+            "Lógica proposicional e inferência",
+            "Conjuntos"
+          ],
+          "Informática": [
+            "Fórmulas do Microsoft Excel",
+            "Extensões de arquivos do Office",
+            "Phishing e segurança na internet",
+            "Firewall"
+          ],
+          "Direito Administrativo": [
+            "Estado, governo e Administração Pública",
+            "Agentes públicos",
+            "Direitos do usuário de serviços públicos",
+            "Controle da Administração",
+            "LGPD no Poder Público"
+          ],
+          "Direito Constitucional": [
+            "Classificação da Constituição",
+            "Direitos fundamentais",
+            "Organização do Estado",
+            "Separação dos Poderes",
+            "Fiscalização na Constituição de Pernambuco"
+          ],
+          "Administração Financeira e Orçamentária": [
+            "Tipos de orçamento",
+            "Princípios orçamentários",
+            "Lei de Responsabilidade Fiscal",
+            "Ciclo orçamentário",
+            "Orçamento participativo"
+          ],
+          "Direito Tributário e Educação Fiscal": [
+            "Conceito de tributo",
+            "Sistema Tributário Nacional",
+            "Crimes contra a ordem tributária",
+            "Programa Nacional de Educação Fiscal"
+          ],
+          "Administração e Gestão Pública": [
+            "Estado e sociedade",
+            "PDCA",
+            "Liderança e motivação",
+            "Administração de materiais",
+            "Matriz SWOT",
+            "Gerenciamento de projetos",
+            "Ciclo de políticas públicas",
+            "Descentralização e participação",
+            "Governo aberto e governo digital",
+            "Missão, visão e valores",
+            "Corrupção e controle social",
+            "Indicadores",
+            "Excelência na gestão pública"
+          ],
+          "Contabilidade": [
+            "Princípios contábeis",
+            "Patrimônio, receitas e despesas",
+            "Regimes de competência e de caixa",
+            "Fatos administrativos"
+          ]
+        },
+        "origem": "prova",
+        "status": "identificado_na_prova",
+        "observacao": "Assuntos identificados pela leitura do caderno de prova. Não representam a transcrição integral do edital."
+      }
     },
     {
       "id": 91,
@@ -1327,7 +1768,80 @@
       "area": "administrativo",
       "banca": "UPENET/IAUPE",
       "prova": "https://www.upenet.com.br/concursos/22_Sefaz/Provas_Gab/ASSSISTENTE%20DE%20APOIO%20ADMINISTRATIVO%20%20CADERNO%2003.pdf",
-      "gabarito": "https://www.upenet.com.br/concursos/22_Sefaz/Provas_Gab/220629_ASSISTENTE%20%20DE%20APOIO%20ADMINISTRATIVO%20DEFINITIVO.pdf"
+      "gabarito": "https://www.upenet.com.br/concursos/22_Sefaz/Provas_Gab/220629_ASSISTENTE%20%20DE%20APOIO%20ADMINISTRATIVO%20DEFINITIVO.pdf",
+      "assuntos": {
+        "disciplinas": {
+          "Língua Portuguesa": [
+            "Interpretação de textos",
+            "Tipologia textual",
+            "Referenciação e pronomes",
+            "Sinonímia",
+            "Conectivos",
+            "Regência",
+            "Concordância",
+            "Gênero textual e texto multimodal"
+          ],
+          "Raciocínio Lógico Matemático": [
+            "Calendário",
+            "Sequências periódicas",
+            "Negação de proposições",
+            "Inferência lógica",
+            "Princípio da casa dos pombos"
+          ],
+          "Informática": [
+            "Hardware e software",
+            "Senhas seguras",
+            "Atalhos do Microsoft Word",
+            "Memória e armazenamento",
+            "Compactação de arquivos"
+          ],
+          "Direito Administrativo": [
+            "Conceito e objeto",
+            "Princípios da Administração Pública",
+            "Administração direta e indireta",
+            "Fraude em licitação",
+            "Proteção de dados pessoais"
+          ],
+          "Direito Constitucional": [
+            "Eficácia das normas constitucionais",
+            "Organização do Estado",
+            "Fiscalização pelo Legislativo",
+            "Atribuições do Presidente da República",
+            "Competências na Constituição de Pernambuco"
+          ],
+          "Direito Tributário e Educação Fiscal": [
+            "Classificação dos tributos",
+            "Impostos",
+            "Competência tributária",
+            "Federalismo fiscal e repartição de receitas",
+            "Crimes contra a ordem tributária",
+            "Justiça fiscal",
+            "Estado Democrático de Direito",
+            "Educação e cidadania"
+          ],
+          "Administração e Gestão Pública": [
+            "Conceitos e funções administrativas",
+            "Gestão de pessoas",
+            "Comunicação organizacional",
+            "Materiais, logística e patrimônio",
+            "Análise de ambiente e matriz SWOT",
+            "Matriz GUT",
+            "Planejamento estratégico",
+            "Indicadores de desempenho",
+            "Políticas públicas",
+            "Conselhos e instituições participativas",
+            "Orçamento participativo",
+            "Gestão por resultados",
+            "Governabilidade e governança",
+            "Ferramentas da qualidade",
+            "Qualidade em serviços",
+            "Excelência na gestão pública"
+          ]
+        },
+        "origem": "prova",
+        "status": "identificado_na_prova",
+        "observacao": "Assuntos identificados pela leitura do caderno de prova. Não representam a transcrição integral do edital."
+      }
     },
     {
       "id": 92,
